@@ -1,5 +1,5 @@
-# ChatForYou.io Wiki Home
-[Home!](https://github.com/chatforyou-io/front-chatforyou-io/wiki)
+# ChatForYou.io Front Home
+[Home](https://github.com/chatforyou-io/front-chatforyou-io/wiki/home)
 
 # 서비스 배포 정리
 ## FrontEnd
