@@ -1,0 +1,9 @@
+# ChatForYou.io Wiki Home
+[Home!](https://github.com/chatforyou-io/front-chatforyou-io/wiki)
+
+# 서비스 배포 정리
+## FrontEnd
+[FrontEnd]
+
+## BackEnd
+[BackEnd](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/ChatForYou.io-BackEnd)
