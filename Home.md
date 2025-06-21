@@ -4,11 +4,11 @@
 - 보다 자세한 코드는 각 Repo 를 확인해주시면 감사하겠습니다.
 
 # FrontEnd
-https://github.com/junotb. 
 
-https://github.com/chatforyou-io/front-chatforyou-io. 
+- https://github.com/junotb
+- https://github.com/chatforyou-io/front-chatforyou-io
 
 # BackEnd
-https://github.com/SeJonJ. 
 
-https://github.com/chatforyou-io/ChatForYou.io-back. 
+- https://github.com/SeJonJ
+- https://github.com/chatforyou-io/ChatForYou.io-back
