@@ -3,9 +3,9 @@
 
 # FrontEnd
 
-[서비스 배포 및 정리](https://github.com/chatforyou-io/front-chatforyou-io/wiki/Docs)
+[서비스 배포 및 정리](https://github.com/chatforyou-io/front-chatforyou-io/wiki/docs)
 
-[이용 약관](https://github.com/chatforyou-io/front-chatforyou-io/wiki/Terms-Of-Service)
+[이용 약관](https://github.com/chatforyou-io/front-chatforyou-io/wiki/terms-of-service)
 
 # BackEnd
-[홈](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/Home)
+[홈](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/home)
